@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>fine italian recipes</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: olivedrab;
+      font-family: Arial, sans-serif;
+    }
+
+    .first {
+      background: beige;
+      width: 880px;
+      margin: auto;
+      border-radius: 10px;
+      padding: 24px;
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .left {
+      display: flex;
+    }
+
+    .text {
+      font-size: 13px;
+      font-weight: bold;
+      color: black;
+      margin-right: 10px;
+    }
+
+    .select {
+      padding: 5px 10px;
+      border: 1px solid lightgray;
+      border-radius: 4px;
+      font-size: 12px;
+      background: white;
+      color: black;
+      margin-right: 10px;
+    }
+
+    .count {
+      font-size: 13px;
+      color: gray;
+    }
+
+    .border {
+      border: none;
+      border-top: 1px solid lightgray;
+      margin-bottom: 22px;
+    }
+
+    .row {
+      display: flex;
+      margin-bottom: 16px;
+    }
+
+    .box {
+      width: 180px;
+      background: white;
+      border: 1px solid lightgray;
+      border-radius: 8px;
+      padding: 12px;
+      margin-right: 16px;
+    }
+
+    .heads {
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 8px;
+      color: black;
+    }
+
+    .image {
+      width: 180px;
+      height: 140px;
+      margin-bottom: 9px;
+    }
+
+    .image img {
+      width: 180px;
+      height: 140px;
+      border-radius: 5px;
+    }
+
+    .content {
+      font-size: 11px;
+      color: gray;
+      margin-bottom: 10px;
+    }
+
+    .read {
+      font-size: 11px;
+      font-weight: bold;
+      color: darkgreen;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="first">
+
+    <div class="top">
+
+      <div class="left">
+
+        <p class="text">Filter articles</p>
+
+        <select class="select">
+          <option>Popular</option>
+        </select>
+
+        <select class="select">
+          <option>Italian</option>
+        </select>
+
+        <select class="select">
+          <option>All types</option>
+        </select>
+
+      </div>
+
+      <div class="count">8 items</div>
+
+    </div>
+
+    <hr class="border">
+
+    <!-- First Row -->
+
+    <div class="row">
+
+      <div class="box">
+
+        <p class="heads">Creamy Spaghetti</p>
+
+        <div class="image">
+          <img
+            src="https://www.allrecipes.com/thmb/QiGptPjQB5mqSXGVxE4sLPMJs_4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/AR-269500-creamy-garlic-pasta-Beauties-2x1-bcd9cb83138849e4b17104a1cd51d063.jpg">
+        </div>
+
+        <p class="content">Quick and easy to make!</p>
+
+        <p class="read">READ</p>
+
+      </div>
+
+      <div class="box">
+
+        <p class="title">Fusilli pomodoro</p>
+
+        <div class="image">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhvQ_cbCwIChA36c16ZYA8C4gBRwkzbkKWiQ&s">
+        </div>
+
+        <p class="info">Juicy and fresh plate</p>
+
+        <p class="read">READ</p>
+
+      </div>
+
+      <div class="box">
+
+        <p class="title">Spaghetti Arrabbiata</p>
+
+        <div class="image">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ1ZK5sYvKPQbQRn88NeTyxKRljvMJd8p3dg&s">
+        </div>
+
+        <p class="info">Pinch of chilli to tingle your mouth</p>
+
+        <p class="read">READ</p>
+
+      </div>
+
+      <div class="box">
+
+        <p class="title">Baked pasta</p>
+
+        <div class="image">
+          <img
+            src="https://www.allrecipes.com/thmb/1D4qQ4rItqomweOgGJVzp9W_NJ0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/11969PastaBakefabeveryday4x3-ae8ac126b676413a984f5dbdae114c4c.jpg">
+        </div>
+
+        <p class="info">Bowl full of cheese and spice!</p>
+
+        <p class="read">READ</p>
+
+      </div>
+
+    </div>
+
+    <!-- Second Row -->
+
+    <div class="row">
+
+      <div class="box">
+
+        <p class="title">Pumpkin Ravioli</p>
+
+        <div class="image">
+          <img
+            src="https://www.halfbakedharvest.com/wp-content/uploads/2021/10/Sage-Butter-Pumpkin-Cheese-Ravioli-1.jpg">
+        </div>
+
+        <p class="info">Sage, butter and pumpkin? Yes!</p>
+
+        <p class="read">READ</p>
+
+      </div>
+
+      <div class="box">
+
+        <p class="title">Linguine Aglio e olio</p>
+
+        <div class="image">
+          <img src="https://cdn.loveandlemons.com/wp-content/uploads/2020/03/spaghetti-aglio-e-olio.jpg">
+        </div>
+
+        <p class="info">Classic meal from Naples</p>
+
+        <p class="read">READ</p>
+
+      </div>
+
+      <div class="box">
+
+        <p class="title">Linguine con Funghi</p>
+
+        <div class="image">
+          <img
+            src="https://images.squarespace-cdn.com/content/v1/5e807e312708f708958d8ba7/1586869916558-PPHTRM25LFIJHO6WWXMP/Linguine+con+porcini+main.jpg">
+        </div>
+
+        <p class="info">Creamy, tasty with a bit of greens</p>
+
+        <p class="read">READ</p>
+
+      </div>
+
+      <div class="box">
+
+        <p class="title">Spaghetti Carbonara</p>
+
+        <div class="image">
+          <img
+            src="https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480_1_5x/img/recipe/ras/Assets/1c036c65cea784cc9f7720e361500779/Derivates/b29ea27a12e2e20a9c51b3d5670c3f2e13adad54.jpg">
+        </div>
+
+        <p class="info">Luscious and wonderfully indulgent</p>
+
+        <p class="read">READ</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>
